@@ -1,1 +1,9 @@
-{"app": "Harsheet File", "version": "1.10", "versionCode": 11, "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.10/Harsheet-File.apk", "sha256": "a2450af823b38e8ae58950f55b79891a981ad835ce7e3cbfc5b0ef1f0a57df11", "size": 276560, "notes": "Document floated glass book card me khulega; multi-page PDF e-book page-turn ke saath; Prev/Next attractive glassy pills + Page pill. App ke andar hi auto-update."}
+{
+ "app": "Harsheet File",
+ "version": "1.11",
+ "versionCode": 12,
+ "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.11/Harsheet-File.apk",
+ "sha256": "156f78cb0cc10dede115a52d8d08ec11d1fe25954524742b898a8c441003000f",
+ "size": 276560,
+ "notes": "Document bada: floated book card mein page width aur height dono poore bharta hai - top se bottom tak pura dikhega, dhyan se padha ja sake. PDF render 1800px sharp, Zoom/Fit aur alag Options menu vaise hi. App ke andar hi auto-update."
+}
