@@ -1,9 +1,9 @@
 {
  "app": "Harsheet File",
- "version": "1.11",
- "versionCode": 12,
- "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.11/Harsheet-File.apk",
- "sha256": "156f78cb0cc10dede115a52d8d08ec11d1fe25954524742b898a8c441003000f",
- "size": 276560,
- "notes": "Document bada: floated book card mein page width aur height dono poore bharta hai - top se bottom tak pura dikhega, dhyan se padha ja sake. PDF render 1800px sharp, Zoom/Fit aur alag Options menu vaise hi. App ke andar hi auto-update."
+ "version": "1.12",
+ "versionCode": 13,
+ "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.12/Harsheet-File.apk",
+ "sha256": "84d134b71566f4198f2015b16bbca579f4da550c71d5533ca6c7b0ace0607d33",
+ "size": 280656,
+ "notes": "Document box ke chaaron edges touch karega (page aspect fit, crop nahi). Hand swipe se page flip, double-tap/pinch Zoom, Zoom me haath drag pan - page katega nahi. Buttons chhote. Auto-update parsing package error fix: verified download (size+SHA+ZIP) ke baad hi PackageInstaller session se install, fail ho to asli wajah app me dikhegi. App ke andar hi auto-update."
 }
