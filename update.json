@@ -1,9 +1,9 @@
 {
  "app": "Harsheet File",
- "version": "1.13",
- "versionCode": 14,
- "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.13/Harsheet-File.apk",
- "sha256": "ea2180b4126cef8348e30276ab529888dad63eb1c694d11728fa673d25e4c247",
- "size": 280656,
- "notes": "v1.13 fix: app khulne par update popup loop band - tag version dotted compare se hota hai, latest version par fake update popup nahi aayega, app seedha khulega. Document edges-touch, swipe flip, zoom pan aur verified auto-update (PackageInstaller session) v1.12 wale hi hain."
+ "version": "1.14",
+ "versionCode": 15,
+ "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.14/Harsheet-File.apk",
+ "sha256": "cc327a69ecedf9c3312802375160518370ed80615dae45851fe3e61aa8ebb7e2",
+ "size": 284752,
+ "notes": "v1.14: floated animated bottom menu - Storage, SD Card, Cloud, USB, Others. SD/USB par real detected volume ki files dikhengi (card ya drive na ho to saaf message aur Refresh). Document reader aur verified in-app auto-update v1.12/v1.13 wale hi hain."
 }
