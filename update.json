@@ -1,9 +1,9 @@
 {
- "app": "Harsheet File",
- "version": "1.14",
- "versionCode": 15,
- "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.14/Harsheet-File.apk",
- "sha256": "cc327a69ecedf9c3312802375160518370ed80615dae45851fe3e61aa8ebb7e2",
- "size": 284752,
- "notes": "v1.14: floated animated bottom menu - Storage, SD Card, Cloud, USB, Others. SD/USB par real detected volume ki files dikhengi (card ya drive na ho to saaf message aur Refresh). Document reader aur verified in-app auto-update v1.12/v1.13 wale hi hain."
+  "app": "Harsheet File",
+  "version": "1.15",
+  "versionCode": 16,
+  "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.15/Harsheet-File.apk",
+  "sha256": "1fafa702a255d46fa8791733a3c5dd5bcbab9a00205538929b6ad69d2afed176",
+  "size": 284752,
+  "notes": "Bottom menu switch smooth — bina hang, turant pill + list. SD/USB rescan switch se hata."
 }
