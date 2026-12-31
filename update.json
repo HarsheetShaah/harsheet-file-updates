@@ -1,9 +1,9 @@
 {
  "app": "Harsheet File",
- "version": "1.12",
- "versionCode": 13,
- "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.12/Harsheet-File.apk",
- "sha256": "84666a7e96ac834cde0464b8a128a997dcb6a0d616e9fac4b339b25bffa5572b",
+ "version": "1.13",
+ "versionCode": 14,
+ "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.13/Harsheet-File.apk",
+ "sha256": "ea2180b4126cef8348e30276ab529888dad63eb1c694d11728fa673d25e4c247",
  "size": 280656,
- "notes": "Document box ke chaaron edges touch karega (page aspect fit, crop nahi). Hand swipe se page flip, double-tap/pinch Zoom, Zoom me haath drag pan - page katega nahi. Buttons chhote. Auto-update parsing package error fix: verified download (size+SHA+ZIP) ke baad hi PackageInstaller session se install, fail ho to asli wajah app me dikhegi. App ke andar hi auto-update."
+ "notes": "v1.13 fix: app khulne par update popup loop band - tag version dotted compare se hota hai, latest version par fake update popup nahi aayega, app seedha khulega. Document edges-touch, swipe flip, zoom pan aur verified auto-update (PackageInstaller session) v1.12 wale hi hain."
 }
