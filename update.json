@@ -1,9 +1,9 @@
 {
   "app": "Harsheet File",
-  "version": "1.15",
-  "versionCode": 16,
-  "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.15/Harsheet-File.apk",
-  "sha256": "1fafa702a255d46fa8791733a3c5dd5bcbab9a00205538929b6ad69d2afed176",
+  "version": "1.16",
+  "versionCode": 17,
+  "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.16/Harsheet-File.apk",
+  "sha256": "325dbfc1e72a2bd134a446a2d86e21e77b775f8bf2be747773c8e3247b7085e9",
   "size": 284752,
-  "notes": "Bottom menu switch smooth — bina hang, turant pill + list. SD/USB rescan switch se hata."
+  "notes": "Offline mode — phone/SD/USB files bina internet chalengi. Update check offline mein skip, internet aate hi khud check."
 }
