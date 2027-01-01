@@ -1,9 +1,9 @@
 {
   "app": "Harsheet File",
-  "version": "1.17",
-  "versionCode": 18,
-  "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.17/Harsheet-File.apk",
-  "sha256": "f9870beb68c8d03b01c6c7ab2657fba86d02535d8db2ad13723a31cc66586413",
+  "version": "1.18",
+  "versionCode": 19,
+  "url": "https://github.com/HarsheetShaah/harsheet-file-updates/releases/download/v1.18/Harsheet-File.apk",
+  "sha256": "d1c151380e752a19432e94e3ecccb72eb31b25988af4fa44647477b7b64246d3",
   "size": 288848,
-  "notes": "Delete fix — phone files ab real path / MediaStore / SAF teeno raaston se delete hongi. Folder delete bhi All files access ON par chalega."
+  "notes": "Speed fix \u2014 app ab turant khulega (scan background me), files list tez, buttons fast. Photo/PDF bhi jaldi khulenge."
 }
